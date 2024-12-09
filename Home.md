@@ -71,5 +71,5 @@ This project is being completed with a group of two members:
 - A shared schedule and milestones for the project can be found at [[Project Schedule](https://github.com/users/Induja21/projects/1/views/1)].
 
 ## Project Demo:
-- Shweta Prasad: [Final_Project_Demo_Shweta](https://drive.google.com/file/d/1ljb3POg4uXDCQY9BZCj_igyvgV1wK-_x/view?usp=drive_link)
-- Induja Narayanan:[Final_Project_Demo_Induja](https://drive.google.com/file/d/1ljPwYxaz9MOUJ5jBdIiofgBoEDRILQdz/view?usp=drive_link)
+- Shweta Prasad: [[Final_Project_Demo_Shweta](https://drive.google.com/file/d/1ljb3POg4uXDCQY9BZCj_igyvgV1wK-_x/view?usp=drive_link)](https://github.com/cu-ecen-aeld/final-project-shpr8875/wiki/Final-Project-Demo-Shweta)
+- Induja Narayanan:[Final_Project_Demo_Induja](https://github.com/cu-ecen-aeld/final-project-Induja21/wiki/Induja-Narayanan's-Final-Project-Video)
