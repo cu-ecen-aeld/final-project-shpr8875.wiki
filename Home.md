@@ -1,7 +1,7 @@
 # Climate Change Monitoring System
 
 ## Overview
-The **Climate Change Monitoring System** is a project designed to monitor environmental data by utilizing two Raspberry Pi 3B devices. The primary goal of the project is to read data from a BMP180 sensor, which provides temperature and pressure readings, and transmit this data to another Raspberry Pi over MQTT. The second Raspberry Pi receives the data and displays it on UART. This system is built using the Yocto Project, which enables a customized, lightweight build for the Raspberry Pi hardware.
+The **Climate Change Monitoring System** is a project designed to monitor environmental data by utilizing two Raspberry Pi 3B devices. The primary goal of the project is to read data from a BMP180 sensor, which provides temperature and pressure readings, and transmit this data to another Raspberry Pi over MQTT. The second Raspberry Pi receives the data and displays it on LCD. This system is built using the Yocto Project, which enables a customized, lightweight build for the Raspberry Pi hardware.
 
 ### Project Goals:
 - Efficiently monitor environmental conditions (temperature and pressure).
@@ -21,7 +21,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 
 ## Hardware Platform
 - **Hardware Platform**: Raspberry Pi 3B
-- **Support**: The project will be supported using Yocto, which provides the support of MQTT, UART and I2C configurations for the Raspberry Pi 3B.
+- **Support**: The project will be supported using Yocto, which provides the support of MQTT, LCD and I2C configurations for the Raspberry Pi 3B.
 - **Documentation**: [Yocto Raspberry Pi Support Documentation](https://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html)
 - **Hardware Requirements**: Two Raspberry Pi 3B boards.
 
@@ -61,10 +61,15 @@ This project is being completed with a group of two members:
 | Team Member       | Responsibility                                                                                  |
 |-------------------|-------------------------------------------------------------------------------------------------|
 | Induja Narayanan  | - Add required layers to the Yocto<br> - Configuring I2C in Yocto<br> - MQTT server and client communication establishment & script creation<br>- Feasibility of adding RUST |
-| Shweta Prasad    | - Initial board bring up by loading yocto on Raspberry Pi 3B <br>- Creation of application script to read the sensor data via I2C<br>- Enabling UART in Yocto<br>- Integration and test|
+| Shweta Prasad    | - Initial board bring up by loading yocto on Raspberry Pi 3B <br>- Creation of application script to read the sensor data via I2C<br>- Enabling UART and LCD in Yocto<br>- Integration and test|
 
 - Shweta Prasad (shweta.prasad@colorado.edu)
 - Induja Narayanan (induja.narayanan@colorado.edu)
 
+
 ## Schedule Page
 - A shared schedule and milestones for the project can be found at [[Project Schedule](https://github.com/users/Induja21/projects/1/views/1)].
+
+## Project Demo:
+- Shweta Prasad: [Final_Project_Demo_Shweta](https://drive.google.com/file/d/1ljb3POg4uXDCQY9BZCj_igyvgV1wK-_x/view?usp=drive_link)
+- Induja Narayanan:[Final_Project_Demo_Induja](https://drive.google.com/file/d/1ljPwYxaz9MOUJ5jBdIiofgBoEDRILQdz/view?usp=drive_link)
