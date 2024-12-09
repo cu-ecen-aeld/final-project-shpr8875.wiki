@@ -14,8 +14,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 
 ### Block Diagram
 
-![Image20241110164501](https://github.com/user-attachments/assets/85443f0d-c832-48da-ad4d-6343f5743f85)
-
+![LCD_ADDED](https://github.com/user-attachments/assets/95d1651a-2cfb-4ca6-a81d-91913298a4ee)
 
 ## Target Build System
 - **Yocto** is the chosen build system to customize and streamline the build for Raspberry Pi 3B.
