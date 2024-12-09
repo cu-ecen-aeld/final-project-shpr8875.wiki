@@ -44,6 +44,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 - **Application**:Write C/RUST to read the data from the sensor
 - **UART**: Configure and use UART to display the contents received in MQTT client
 - **I2C**:Configure and use I2C to read the sensor data
+- **LCD**:Configure and use LCD to display the sensor data
 
 ## Shared Material
 - This project uses yocto build setup covered in this AESD course.
