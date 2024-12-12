@@ -79,15 +79,15 @@ def read_bytes(register, length):
 
 #### Example 1: BMP180 Sensor Communication
 The **BMP180 sensor** is used to read temperature and pressure data over I²C.  
-Refer to the [[BMP180 Python script](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/bmp180sensor/bmp180sensor.py)](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/bmp180sensor/bmp180sensor.py) for full implementation details.
+Refer to the [BMP180 Python script](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/bmp180sensor/bmp180sensor.py)](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/bmp180sensor/bmp180sensor.py) for full implementation details.
 
 #### Example 2: I²C LCD Communication
 The **I²C-enabled LCD** is controlled to display strings using specific commands.  
-Refer to the [[LCD Python script](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/lcd_interface/lcd_display.py)](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/lcd_interface/lcd_display.py) for complete code.
+Refer to the [LCD Python script](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/lcd_interface/lcd_display.py)](https://github.com/cu-ecen-aeld/final-project-shpr8875/blob/main/lcd_interface/lcd_display.py) for complete code.
 
 ---
 
 ## References
-1. [[Linux I²C Interface Documentation](https://www.kernel.org/doc/Documentation/i2c/dev-interface)](https://www.kernel.org/doc/Documentation/i2c/dev-interface)  
-2. [[BMP180 I²C Interface](https://www.theengineeringprojects.com/2023/06/how-to-interface-bmp180-air-pressure-sensor-with-pi-4.html)  
-3. [[Circuit Basics: Raspberry Pi I²C LCD](https://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/)](https://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/)
+1. [Linux I²C Interface Documentation](https://www.kernel.org/doc/Documentation/i2c/dev-interface)](https://www.kernel.org/doc/Documentation/i2c/dev-interface)  
+2. [BMP180 I²C Interface](https://www.theengineeringprojects.com/2023/06/how-to-interface-bmp180-air-pressure-sensor-with-pi-4.html)  
+3. [Circuit Basics: Raspberry Pi I²C LCD](https://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/)](https://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/)
